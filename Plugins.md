@@ -13,26 +13,32 @@ NOTE: The order of the plugin list should not be changed, because some plugins d
       user name. There for the plugin uses the profileService EJB
 3. **org.imixs.marty.plugins.SequenceNumberPlugin**
     * This Plugin computes a sequence Number
-4. org.imixs.marty.plugins.TeamPlugin
+4. **org.imixs.marty.plugins.TeamPlugin**
      * Computes the team members from the associated process and space entities.
 
-5. org.imixs.marty.plugins.DeputyPlugin
+5. **org.imixs.marty.plugins.DeputyPlugin**
+    * This plugin computes for each name field (prafix = 'nam') if the user has a
+      deputy entry in the corresponding user profile entity. If so the deputy will
+      be added to the name field. 
+6. **org.imixs.workflow.plugins.AccessPlugin**
+    * Computes the read and write access
 
-6. org.imixs.workflow.plugins.AccessPlugin
+7. **org.imixs.marty.plugins.DMSPlugin**
+    * Updates the read and write access of an BlobWorkitem (Must run after AccessPlugin!)
 
-7. org.imixs.marty.plugins.DMSPlugin
+8. **org.imixs.workflow.plugins.OwnerPlugin**
 
-8. org.imixs.workflow.plugins.OwnerPlugin
+9. **org.imixs.workflow.plugins.jee.HistoryPlugin**
 
-9. org.imixs.workflow.plugins.jee.HistoryPlugin
+10. **org.imixs.workflow.plugins.LogPlugin**
 
-10. org.imixs.workflow.plugins.LogPlugin
+11. **org.imixs.marty.plugins.ApplicationPlugin**
+    * Computes the Abstract, Summary, Editor and ImageURL
 
-11. org.imixs.marty.plugins.ApplicationPlugin
+12. **org.imixs.workflow.plugins.ResultPlugin**
 
-12. org.imixs.workflow.plugins.ResultPlugin
+13. **org.imixs.marty.plugins.MailPlugin**
 
-13. org.imixs.marty.plugins.MailPlugin
-
-14. org.imixs.workflow.plugins.jee.extended.LucenePlugin
+14. **org.imixs.workflow.plugins.jee.extended.LucenePlugin**
+    * Updates the lucene index
 
