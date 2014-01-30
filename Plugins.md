@@ -7,12 +7,15 @@ NOTE: The order of the plugin list should not be changed, because some plugins d
 
 1. **org.imixs.workflow.plugins.RulePlugin**
     * This Plugin can be used to compute the next activity by evaluating business rules 
+
 2. **org.imixs.marty.plugins.ProfilePlugin**
     * The Plugin provides a mechanism to translate elements of an 
       activityEntity to replace placeholders for a user id with the corresponding
       user name. There for the plugin uses the profileService EJB
+
 3. **org.imixs.marty.plugins.SequenceNumberPlugin**
     * This Plugin computes a sequence Number
+
 4. **org.imixs.marty.plugins.TeamPlugin**
      * Computes the team members from the associated process and space entities.
 
@@ -20,6 +23,7 @@ NOTE: The order of the plugin list should not be changed, because some plugins d
     * This plugin computes for each name field (prafix = 'nam') if the user has a
       deputy entry in the corresponding user profile entity. If so the deputy will
       be added to the name field. 
+
 6. **org.imixs.workflow.plugins.AccessPlugin**
     * Computes the read and write access
 
@@ -34,6 +38,7 @@ NOTE: The order of the plugin list should not be changed, because some plugins d
 
 11. **org.imixs.marty.plugins.ApplicationPlugin**
     * Computes the Abstract, Summary, Editor and ImageURL
+
 
 12. **org.imixs.workflow.plugins.ResultPlugin**
 
