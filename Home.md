@@ -8,8 +8,3 @@ Content:
 1. [Plugins](Plugins)
 
 
-== Inital Setup ==
-
-After first Deployment call the following URL to start an intial setup
-
-http://localhost:8080/office/setup/
