@@ -64,5 +64,50 @@ To create a new maven project from an archetype you can use the Eclipse IDE with
 
 It is also possible to create a custom build using maven command line tool. 
 
-   mvn archetype:generate -Dfilter=imixs-office
+    mvn archetype:generate -Dfilter=imixs-office
 
+## Run with Docker
+
+Imixs-Office-Workflow provides a Docker Container to run the service on any Docker host. The docker image is based on the docker image imixs/wildfly.
+
+Docker for Development
+
+Developers can use a docker image for testing and the development of new features. To build a new container first build the maven artefact running:
+
+    mvn clean install -Pdocker
+
+To start Imixs-Office-Workflow with docker the docker-compose command can be used:
+
+    docker-compose up
+
+**Note:** this command will start two containers, a postgreSQL server and a Wildfly Server. See the docker-compose.yml file for the configuration details.
+
+## Mount Points
+
+The default configuration sets a local mount point at the following location:
+
+    ~/git/imixs-office-workflow/src/docker/.deployments
+
+Make sure that this directory exits. During development new versions can easily deployed into this directory which is the auto-deployment folder of Wildfly. For further details see the imixs/wildfly docker image.
+
+## Docker for Production
+
+To run Imixs-Office-Workflow in a Docker production environment the project proveds serveral additional maven profiles:
+
+### docker-build
+
+With the profile 'docker-build' a docker container based on the current version of Imixs-Office-Workflow is created locally
+
+    mvn clean install -Pdocker-build
+
+### docker-push
+
+With the 'docker-push' profile the current version of Imixs-Office-Workflow can be pushed to a remote repository:
+
+   mvn clean install -Pdocker-push -Dorg.imixs.docker.registry=localhost:5000
+
+where 'localhost:5000' need to be replaced with the host of a private registry. See the docker-push command for more details.
+
+### docker-hub
+
+Imixs-Office-Workflow is also available on Docker-Hub. The public docker images can be used for development and production. If you need technical support please contact imixs.com
