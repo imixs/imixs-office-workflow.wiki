@@ -47,3 +47,22 @@ Before you can create a custom build from the imixs-office-archetype you need to
         </activeProfiles>
     .....
 
+Now you can create a new maven project based on the latest version of the archetype
+
+### Creating a custom build using Eclipse
+
+To create a new maven project from an archetype you can use the Eclipse IDE with the Maven Plugin (m2e). This Eclipse plugin provides an easy wizard to create a new maven project based on an archetype.
+
+1. From the main menue choose 'File -> New -> other'
+2. Select 'Maven -> Maven Project' and click next
+3. Leave the default creation setup and click next again
+4. Now search for the Imixs archetype by entering 'com.imixs.workflow'. Eclipse will search the repository for the latest archetype
+5. Click next to setup your project, choose a groupID and artifactID
+6. Click finish to create the project
+
+![](http://www.imixs.org/marty/images/maven001.png)
+
+It is also possible to create a custom build using maven command line tool. 
+
+   mvn archetype:generate -Dfilter=imixs-office
+
