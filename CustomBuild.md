@@ -62,7 +62,7 @@ To create a new maven project from an archetype you can use the Eclipse IDE with
 
 ![](http://www.imixs.org/marty/images/maven001.png)
 
-It is also possible to create a custom build using maven command line tool. 
+It is also possible to create a custom build using maven command line tool: 
 
     mvn archetype:generate -Dfilter=imixs-office
 
