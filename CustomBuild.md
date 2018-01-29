@@ -16,4 +16,34 @@ Although it is not absolutely necessary, it simplifies the development of a cust
 ### Maven 3.x
 _Imixs-Office-Workflow_ can be build with maven. It is recommended that you have installed [Apache Maven 3.0](https://maven.apache.org/) or higher. Also you should be familiar with the build concept of maven. 
 
+## Let's get Started!
+Now we can start with the custom build. As _Imixs-Office-Workflow_ is based on Maven even the custom build is created by Maven Archetype. 
+ You can change the behaviour and layout of your custom build without conflicting with any updates made by the Imixs  project. Also you can easily upgrade to any new version of _Imixs-Office-Workflow_.
+
+### Add the Imixs Maven repository
+Before you can create a custom build from the imixs-office-archetype you need to add the Imixs Repository server to your maven configuration. Open your maven settings.xml ([USERHOME]/.m2/settings.xml) and add the imixs server to your default maven profile configuration section:
+
+
+
+
+    ....
+     ......
+     <profiles>
+            <profile>
+                <id>default</id>
+                 <repositories>          
+                 <!-- Imixs Maven Repository -->
+                    <repository>
+                        <id>imixs-repository</id>
+                        <name>Imixs Maven Repository</name>
+                        <url>http://www.imixs.org/maven/</url>
+                        <layout>default</layout>
+                    </repository>
+                </repositories>
+            </profile>
+        </profiles>
+        <activeProfiles>
+            <activeProfile>default</activeProfile>
+        </activeProfiles>
+    .....
 
