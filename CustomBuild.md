@@ -60,7 +60,7 @@ To create a new maven project from an archetype you can use the Eclipse IDE with
 5. Click next to setup your project, choose a groupID and artifactID
 6. Click finish to create the project
 
-![](http://www.imixs.org/marty/images/maven001.png)
+![](http://www.imixs.org/marty/images/maven001a.png)
 
 It is also possible to create a custom build using maven command line tool: 
 
