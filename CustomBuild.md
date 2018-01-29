@@ -104,7 +104,7 @@ With the profile 'docker-build' a docker container based on the current version 
 
 With the 'docker-push' profile the current version of Imixs-Office-Workflow can be pushed to a remote repository:
 
-   mvn clean install -Pdocker-push -Dorg.imixs.docker.registry=localhost:5000
+    mvn clean install -Pdocker-push -Dorg.imixs.docker.registry=localhost:5000
 
 where 'localhost:5000' need to be replaced with the host of a private registry. See the docker-push command for more details.
 
